@@ -1,6 +1,5 @@
-// ĐIỀN 2 DÒNG DƯỚI ĐÂY MỘT LẦN DUY NHẤT (xem HUONG-DAN.html).
-// Khi cập nhật app sau này, chỉ thay file index.html, KHÔNG thay file này.
+// Cấu hình của chủ app. Khi cập nhật app, chỉ thay index.html, KHÔNG thay file này.
 window.SO_THU_CHI = {
-  CLIENT_ID: '',   // Bước 2: dạng 1234567890-abc...apps.googleusercontent.com
-  API_URL: ''      // Bước 3: dạng https://script.google.com/macros/s/AKfy.../exec
+  CLIENT_ID: '832267707315-tcc890ota4emglg6opj2ase5inlf4uuh.apps.googleusercontent.com',
+  API_URL: 'https://script.google.com/macros/s/AKfycbxthv0eK3fPhYcooL4BALOLw9fAv47EL8IfQG7ykqW-zxNJm3FvVxgS_Yrt1ErO_0rf/exec'
 };
