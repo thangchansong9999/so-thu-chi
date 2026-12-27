@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Sổ Thu Chi",
+  "short_name": "Sổ Thu Chi",
+  "description": "Sổ thu chi cá nhân, dữ liệu nằm trong Google Drive của bạn.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f3f8",
+  "theme_color": "#f5f3f8",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Thêm khoản chi", "url": "./?add=chi", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Quét hoá đơn", "url": "./?add=scan", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "share_target": { "action": "./share", "method": "POST", "enctype": "multipart/form-data", "params": { "files": [{ "name": "image", "accept": ["image/*"] }] } }
+}
